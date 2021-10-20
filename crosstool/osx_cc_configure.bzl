@@ -98,7 +98,7 @@ def configure_osx_toolchain(repository_ctx, cpu_value, overriden_tools):
         "@bazel_tools//tools/objc:make_hashed_objlist.py",
         "@bazel_tools//tools/objc:xcrunwrapper.sh",
         "@bazel_tools//tools/osx/crosstool:BUILD.tpl",
-        "@bazel_tools//tools/osx/crosstool:cc_toolchain_config.bzl",
+        "@//crosstool:cc_toolchain_config.bzl",
         "@bazel_tools//tools/osx/crosstool:wrapped_clang.cc",
         "@bazel_tools//tools/osx:xcode_locator.m",
     ])
@@ -150,7 +150,7 @@ def configure_osx_toolchain(repository_ctx, cpu_value, overriden_tools):
             "make_hashed_objlist.py",
         )
         repository_ctx.symlink(
-            paths["@bazel_tools//tools/osx/crosstool:cc_toolchain_config.bzl"],
+            paths["@//crosstool:cc_toolchain_config.bzl"],
             "cc_toolchain_config.bzl",
         )
         libtool_check_unique_src_path = str(repository_ctx.path(
