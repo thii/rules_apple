@@ -22,14 +22,18 @@ import tempfile
 from build_bazel_rules_apple.tools.bitcode_strip import bitcode_strip
 from build_bazel_rules_apple.tools.wrapper_common import execute
 from build_bazel_rules_apple.tools.wrapper_common import lipo
+from bazel_tools.tools.python.runfiles import runfiles
 
 
 def _copy_swift_stdlibs(binaries_to_scan, sdk_platform, destination_path):
   """Copies the Swift stdlibs required by the binaries to the destination."""
   # Rely on the swift-stdlib-tool to determine the subset of Swift stdlibs that
   # these binaries require.
+  r = runfiles.Create()
+  env = r.EnvVars()
+  swift_stdlib_tool_path = r.Rlocation("build_bazel_rules_apple/tools/swift_stdlib_tool_bin")
   cmd = [
-      "xcrun", "swift-stdlib-tool", "--copy", "--platform", sdk_platform,
+      swift_stdlib_tool_path, "--copy", "--platform", sdk_platform,
       "--destination", destination_path
   ]
   for binary_to_scan in binaries_to_scan:
