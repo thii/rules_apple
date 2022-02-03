@@ -8,6 +8,7 @@ swift_library(
     name = "Sources",
     srcs = [
         "Sources/AppDelegate.swift",
+        "Sources/Dummy.swift",
     ],
     data = [
         # "Resources/Main.storyboard",
