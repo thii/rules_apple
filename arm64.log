@@ -61,7 +61,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "1.029s"
+  "walltime": "1.139s"
 }{
   "commandArgs": ["bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/tools/plisttool/plisttool", "bazel-out/applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/HelloWorldSwift-intermediates/Info.plist-root-control"],
   "environmentVariables": [{
@@ -167,7 +167,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.308s"
+  "walltime": "0.306s"
 }{
   "commandArgs": ["bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/tools/swift_stdlib_tool/swift_stdlib_tool", "--platform", "iphonesimulator", "--output_path", "bazel-out/applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/HelloWorldSwift-intermediates/swiftlibs", "--binary", "bazel-out/applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/HelloWorldSwift_lipobin", "--strip_bitcode"],
   "environmentVariables": [{
@@ -186,8 +186,8 @@
   "inputs": [{
     "path": "bazel-out/applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/HelloWorldSwift_lipobin",
     "digest": {
-      "hash": "755b243842b5f2afb7ab5c57bd9b7b81a55f0680e3b7cfa4794617621df1f072",
-      "sizeBytes": "97920",
+      "hash": "bc7ce4a5435112d976e5b91d7d8527a3d55d67bfced794f409e80c79c85925e5",
+      "sizeBytes": "97928",
       "hashFunctionName": "SHA-256"
     }
   }, {
@@ -350,7 +350,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.781s"
+  "walltime": "0.916s"
 }{
   "commandArgs": ["bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/tools/bundletool/bundletool", "bazel-out/applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/HelloWorldSwift-intermediates/bundletool_control.json"],
   "environmentVariables": [],
@@ -360,8 +360,8 @@
   "inputs": [{
     "path": "bazel-out/applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/HelloWorldSwift-intermediates/HelloWorldSwift",
     "digest": {
-      "hash": "755b243842b5f2afb7ab5c57bd9b7b81a55f0680e3b7cfa4794617621df1f072",
-      "sizeBytes": "97920",
+      "hash": "bc7ce4a5435112d976e5b91d7d8527a3d55d67bfced794f409e80c79c85925e5",
+      "sizeBytes": "97928",
       "hashFunctionName": "SHA-256"
     }
   }, {
@@ -521,8 +521,8 @@
   "actualOutputs": [{
     "path": "bazel-out/applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/HelloWorldSwift-intermediates/unprocessed_archive.zip",
     "digest": {
-      "hash": "746fe59b8579bbea0a20cef8ab99e7fc213cc0d5d2d3be1be4e1c768eb8d0314",
-      "sizeBytes": "10850762",
+      "hash": "c01f0112578061de1cdf0cab0c9f9e976e0622957a5fe66a77f60a71304ba7ff",
+      "sizeBytes": "10850770",
       "hashFunctionName": "SHA-256"
     }
   }],
@@ -531,7 +531,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.345s"
+  "walltime": "0.499s"
 }{
   "commandArgs": ["bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/tools/plisttool/plisttool", "bazel-out/applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/entitlements/HelloWorldSwiftplisttool-control"],
   "environmentVariables": [{
@@ -616,7 +616,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.592s"
+  "walltime": "0.724s"
 }{
   "commandArgs": ["bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/tools/plisttool/plisttool", "bazel-out/applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/entitlements/HelloWorldSwiftsimulator-plisttool-control"],
   "environmentVariables": [{
@@ -701,7 +701,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.441s"
+  "walltime": "0.389s"
 }{
   "commandArgs": ["bazel-out/applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/HelloWorldSwift-intermediates/process-and-sign-312070800.sh", "should_sign"],
   "environmentVariables": [{
@@ -727,8 +727,8 @@
   }, {
     "path": "bazel-out/applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/HelloWorldSwift-intermediates/unprocessed_archive.zip",
     "digest": {
-      "hash": "746fe59b8579bbea0a20cef8ab99e7fc213cc0d5d2d3be1be4e1c768eb8d0314",
-      "sizeBytes": "10850762",
+      "hash": "c01f0112578061de1cdf0cab0c9f9e976e0622957a5fe66a77f60a71304ba7ff",
+      "sizeBytes": "10850770",
       "hashFunctionName": "SHA-256"
     }
   }, {
@@ -797,8 +797,8 @@
   "actualOutputs": [{
     "path": "bazel-out/applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/HelloWorldSwift.ipa",
     "digest": {
-      "hash": "59d9db486cfeaaed129c042eb608f4f94eff41308774eb4b63c1e8a08627ff2e",
-      "sizeBytes": "10876029",
+      "hash": "95cb12c67b2d91d03d9e591ad8b63d0ad12373873a3e7cd9e4cf21bd47613862",
+      "sizeBytes": "10876045",
       "hashFunctionName": "SHA-256"
     }
   }],
@@ -807,7 +807,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "1.104s"
+  "walltime": "1.407s"
 }{
   "commandArgs": ["external/local_config_cc/wrapped_clang_pp", "-D_FORTIFY_SOURCE\u003d1", "-fstack-protector", "-fcolor-diagnostics", "-Wall", "-Wthread-safety", "-Wself-assign", "-fno-omit-frame-pointer", "-g0", "-O2", "-DNDEBUG", "-DNS_BLOCK_ASSERTIONS\u003d1", "-std\u003dc++11", "DEBUG_PREFIX_MAP_PWD\u003d.", "-iquote", "external/build_bazel_rules_swift", "-iquote", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift", "-MD", "-MF", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/common/_objs/bazel_substitutions/bazel_substitutions.d", "-frandom-seed\u003dbazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/common/_objs/bazel_substitutions/bazel_substitutions.o", "-isysroot", "__BAZEL_XCODE_SDKROOT__", "-F__BAZEL_XCODE_SDKROOT__/System/Library/Frameworks", "-F__BAZEL_XCODE_DEVELOPER_DIR__/Platforms/MacOSX.platform/Developer/Library/Frameworks", "-mmacosx-version-min\u003d12.1", "-no-canonical-prefixes", "-pthread", "-g0", "-g0", "-no-canonical-prefixes", "-Wno-builtin-macro-redefined", "-D__DATE__\u003d\"redacted\"", "-D__TIMESTAMP__\u003d\"redacted\"", "-D__TIME__\u003d\"redacted\"", "-target", "arm64-apple-macosx", "-c", "external/build_bazel_rules_swift/tools/common/bazel_substitutions.cc", "-o", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/common/_objs/bazel_substitutions/bazel_substitutions.o"],
   "environmentVariables": [{
@@ -926,7 +926,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "1.156s"
+  "walltime": "1.026s"
 }{
   "commandArgs": ["external/local_config_cc/wrapped_clang_pp", "-D_FORTIFY_SOURCE\u003d1", "-fstack-protector", "-fcolor-diagnostics", "-Wall", "-Wthread-safety", "-Wself-assign", "-fno-omit-frame-pointer", "-g0", "-O2", "-DNDEBUG", "-DNS_BLOCK_ASSERTIONS\u003d1", "-std\u003dc++11", "DEBUG_PREFIX_MAP_PWD\u003d.", "-iquote", "external/build_bazel_rules_swift", "-iquote", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift", "-MD", "-MF", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/common/_objs/file_system/file_system.d", "-frandom-seed\u003dbazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/common/_objs/file_system/file_system.o", "-isysroot", "__BAZEL_XCODE_SDKROOT__", "-F__BAZEL_XCODE_SDKROOT__/System/Library/Frameworks", "-F__BAZEL_XCODE_DEVELOPER_DIR__/Platforms/MacOSX.platform/Developer/Library/Frameworks", "-mmacosx-version-min\u003d12.1", "-no-canonical-prefixes", "-pthread", "-g0", "-g0", "-no-canonical-prefixes", "-Wno-builtin-macro-redefined", "-D__DATE__\u003d\"redacted\"", "-D__TIMESTAMP__\u003d\"redacted\"", "-D__TIME__\u003d\"redacted\"", "-target", "arm64-apple-macosx", "-c", "external/build_bazel_rules_swift/tools/common/file_system.cc", "-o", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/common/_objs/file_system/file_system.o"],
   "environmentVariables": [{
@@ -1052,7 +1052,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.560s"
+  "walltime": "0.528s"
 }{
   "commandArgs": ["external/local_config_cc/wrapped_clang_pp", "-D_FORTIFY_SOURCE\u003d1", "-fstack-protector", "-fcolor-diagnostics", "-Wall", "-Wthread-safety", "-Wself-assign", "-fno-omit-frame-pointer", "-g0", "-O2", "-DNDEBUG", "-DNS_BLOCK_ASSERTIONS\u003d1", "-std\u003dc++11", "DEBUG_PREFIX_MAP_PWD\u003d.", "-iquote", "external/build_bazel_rules_swift", "-iquote", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift", "-MD", "-MF", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/common/_objs/path_utils/path_utils.d", "-frandom-seed\u003dbazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/common/_objs/path_utils/path_utils.o", "-isysroot", "__BAZEL_XCODE_SDKROOT__", "-F__BAZEL_XCODE_SDKROOT__/System/Library/Frameworks", "-F__BAZEL_XCODE_DEVELOPER_DIR__/Platforms/MacOSX.platform/Developer/Library/Frameworks", "-mmacosx-version-min\u003d12.1", "-no-canonical-prefixes", "-pthread", "-g0", "-g0", "-no-canonical-prefixes", "-Wno-builtin-macro-redefined", "-D__DATE__\u003d\"redacted\"", "-D__TIMESTAMP__\u003d\"redacted\"", "-D__TIME__\u003d\"redacted\"", "-target", "arm64-apple-macosx", "-c", "external/build_bazel_rules_swift/tools/common/path_utils.cc", "-o", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/common/_objs/path_utils/path_utils.o"],
   "environmentVariables": [{
@@ -1171,7 +1171,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.483s"
+  "walltime": "0.476s"
 }{
   "commandArgs": ["external/local_config_cc/wrapped_clang_pp", "-D_FORTIFY_SOURCE\u003d1", "-fstack-protector", "-fcolor-diagnostics", "-Wall", "-Wthread-safety", "-Wself-assign", "-fno-omit-frame-pointer", "-g0", "-O2", "-DNDEBUG", "-DNS_BLOCK_ASSERTIONS\u003d1", "-std\u003dc++11", "DEBUG_PREFIX_MAP_PWD\u003d.", "-iquote", "external/build_bazel_rules_swift", "-iquote", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift", "-MD", "-MF", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/common/_objs/process/process.d", "-frandom-seed\u003dbazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/common/_objs/process/process.o", "-isysroot", "__BAZEL_XCODE_SDKROOT__", "-F__BAZEL_XCODE_SDKROOT__/System/Library/Frameworks", "-F__BAZEL_XCODE_DEVELOPER_DIR__/Platforms/MacOSX.platform/Developer/Library/Frameworks", "-mmacosx-version-min\u003d12.1", "-no-canonical-prefixes", "-pthread", "-g0", "-g0", "-no-canonical-prefixes", "-Wno-builtin-macro-redefined", "-D__DATE__\u003d\"redacted\"", "-D__TIMESTAMP__\u003d\"redacted\"", "-D__TIME__\u003d\"redacted\"", "-target", "arm64-apple-macosx", "-c", "external/build_bazel_rules_swift/tools/common/process.cc", "-o", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/common/_objs/process/process.o"],
   "environmentVariables": [{
@@ -1297,7 +1297,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.648s"
+  "walltime": "0.650s"
 }{
   "commandArgs": ["external/local_config_cc/libtool", "@bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/common/libbazel_substitutions.a-2.params"],
   "environmentVariables": [{
@@ -1402,7 +1402,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.103s"
+  "walltime": "0.134s"
 }{
   "commandArgs": ["external/local_config_cc/libtool", "@bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/common/libfile_system.a-2.params"],
   "environmentVariables": [{
@@ -1507,7 +1507,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.110s"
+  "walltime": "0.114s"
 }{
   "commandArgs": ["external/local_config_cc/libtool", "@bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/common/libpath_utils.a-2.params"],
   "environmentVariables": [{
@@ -1612,7 +1612,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.123s"
+  "walltime": "0.136s"
 }{
   "commandArgs": ["external/local_config_cc/libtool", "@bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/common/libprocess.a-2.params"],
   "environmentVariables": [{
@@ -1717,7 +1717,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.097s"
+  "walltime": "0.104s"
 }{
   "commandArgs": ["external/local_config_cc/wrapped_clang_pp", "-D_FORTIFY_SOURCE\u003d1", "-fstack-protector", "-fcolor-diagnostics", "-Wall", "-Wthread-safety", "-Wself-assign", "-fno-omit-frame-pointer", "-g0", "-O2", "-DNDEBUG", "-DNS_BLOCK_ASSERTIONS\u003d1", "-std\u003dc++11", "DEBUG_PREFIX_MAP_PWD\u003d.", "-iquote", "external/build_bazel_rules_swift", "-iquote", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift", "-iquote", "external/com_github_nlohmann_json", "-iquote", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/com_github_nlohmann_json", "-isystem", "external/com_github_nlohmann_json/include", "-isystem", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/com_github_nlohmann_json/include", "-MD", "-MF", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/worker/_objs/compile_without_worker/compile_without_worker.d", "-frandom-seed\u003dbazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/worker/_objs/compile_without_worker/compile_without_worker.o", "-isysroot", "__BAZEL_XCODE_SDKROOT__", "-F__BAZEL_XCODE_SDKROOT__/System/Library/Frameworks", "-F__BAZEL_XCODE_DEVELOPER_DIR__/Platforms/MacOSX.platform/Developer/Library/Frameworks", "-mmacosx-version-min\u003d12.1", "-no-canonical-prefixes", "-pthread", "-g0", "-g0", "-no-canonical-prefixes", "-Wno-builtin-macro-redefined", "-D__DATE__\u003d\"redacted\"", "-D__TIMESTAMP__\u003d\"redacted\"", "-D__TIME__\u003d\"redacted\"", "-target", "arm64-apple-macosx", "-c", "external/build_bazel_rules_swift/tools/worker/compile_without_worker.cc", "-o", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/worker/_objs/compile_without_worker/compile_without_worker.o"],
   "environmentVariables": [{
@@ -2109,7 +2109,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.539s"
+  "walltime": "0.554s"
 }{
   "commandArgs": ["external/local_config_cc/wrapped_clang_pp", "-D_FORTIFY_SOURCE\u003d1", "-fstack-protector", "-fcolor-diagnostics", "-Wall", "-Wthread-safety", "-Wself-assign", "-fno-omit-frame-pointer", "-g0", "-O2", "-DNDEBUG", "-DNS_BLOCK_ASSERTIONS\u003d1", "-std\u003dc++11", "DEBUG_PREFIX_MAP_PWD\u003d.", "-iquote", "external/build_bazel_rules_swift", "-iquote", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift", "-iquote", "external/com_github_nlohmann_json", "-iquote", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/com_github_nlohmann_json", "-isystem", "external/com_github_nlohmann_json/include", "-isystem", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/com_github_nlohmann_json/include", "-MD", "-MF", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/worker/_objs/swift_runner/output_file_map.d", "-frandom-seed\u003dbazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/worker/_objs/swift_runner/output_file_map.o", "-isysroot", "__BAZEL_XCODE_SDKROOT__", "-F__BAZEL_XCODE_SDKROOT__/System/Library/Frameworks", "-F__BAZEL_XCODE_DEVELOPER_DIR__/Platforms/MacOSX.platform/Developer/Library/Frameworks", "-mmacosx-version-min\u003d12.1", "-no-canonical-prefixes", "-pthread", "-g0", "-g0", "-no-canonical-prefixes", "-Wno-builtin-macro-redefined", "-D__DATE__\u003d\"redacted\"", "-D__TIMESTAMP__\u003d\"redacted\"", "-D__TIME__\u003d\"redacted\"", "-target", "arm64-apple-macosx", "-c", "external/build_bazel_rules_swift/tools/worker/output_file_map.cc", "-o", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/worker/_objs/swift_runner/output_file_map.o"],
   "environmentVariables": [{
@@ -2494,7 +2494,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "2.635s"
+  "walltime": "2.609s"
 }{
   "commandArgs": ["external/local_config_cc/wrapped_clang_pp", "-D_FORTIFY_SOURCE\u003d1", "-fstack-protector", "-fcolor-diagnostics", "-Wall", "-Wthread-safety", "-Wself-assign", "-fno-omit-frame-pointer", "-g0", "-O2", "-DNDEBUG", "-DNS_BLOCK_ASSERTIONS\u003d1", "-std\u003dc++11", "DEBUG_PREFIX_MAP_PWD\u003d.", "-iquote", "external/build_bazel_rules_swift", "-iquote", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift", "-iquote", "external/com_github_nlohmann_json", "-iquote", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/com_github_nlohmann_json", "-isystem", "external/com_github_nlohmann_json/include", "-isystem", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/com_github_nlohmann_json/include", "-MD", "-MF", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/worker/_objs/swift_runner/swift_runner.d", "-frandom-seed\u003dbazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/worker/_objs/swift_runner/swift_runner.o", "-isysroot", "__BAZEL_XCODE_SDKROOT__", "-F__BAZEL_XCODE_SDKROOT__/System/Library/Frameworks", "-F__BAZEL_XCODE_DEVELOPER_DIR__/Platforms/MacOSX.platform/Developer/Library/Frameworks", "-mmacosx-version-min\u003d12.1", "-no-canonical-prefixes", "-pthread", "-g0", "-g0", "-no-canonical-prefixes", "-Wno-builtin-macro-redefined", "-D__DATE__\u003d\"redacted\"", "-D__TIMESTAMP__\u003d\"redacted\"", "-D__TIME__\u003d\"redacted\"", "-target", "arm64-apple-macosx", "-c", "external/build_bazel_rules_swift/tools/worker/swift_runner.cc", "-o", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/worker/_objs/swift_runner/swift_runner.o"],
   "environmentVariables": [{
@@ -2879,7 +2879,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "2.054s"
+  "walltime": "1.923s"
 }{
   "commandArgs": ["external/local_config_cc/wrapped_clang_pp", "-D_FORTIFY_SOURCE\u003d1", "-fstack-protector", "-fcolor-diagnostics", "-Wall", "-Wthread-safety", "-Wself-assign", "-fno-omit-frame-pointer", "-g0", "-O2", "-DNDEBUG", "-DNS_BLOCK_ASSERTIONS\u003d1", "-std\u003dc++11", "DEBUG_PREFIX_MAP_PWD\u003d.", "-iquote", "external/build_bazel_rules_swift", "-iquote", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift", "-iquote", "external/com_github_nlohmann_json", "-iquote", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/com_github_nlohmann_json", "-iquote", "external/bazel_tools", "-iquote", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/bazel_tools", "-isystem", "external/com_github_nlohmann_json/include", "-isystem", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/com_github_nlohmann_json/include", "-MD", "-MF", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/worker/_objs/worker/no_worker_main.d", "-frandom-seed\u003dbazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/worker/_objs/worker/no_worker_main.o", "-isysroot", "__BAZEL_XCODE_SDKROOT__", "-F__BAZEL_XCODE_SDKROOT__/System/Library/Frameworks", "-F__BAZEL_XCODE_DEVELOPER_DIR__/Platforms/MacOSX.platform/Developer/Library/Frameworks", "-mmacosx-version-min\u003d12.1", "-no-canonical-prefixes", "-pthread", "-g0", "-g0", "-no-canonical-prefixes", "-Wno-builtin-macro-redefined", "-D__DATE__\u003d\"redacted\"", "-D__TIMESTAMP__\u003d\"redacted\"", "-D__TIME__\u003d\"redacted\"", "-target", "arm64-apple-macosx", "-c", "external/build_bazel_rules_swift/tools/worker/no_worker_main.cc", "-o", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/worker/_objs/worker/no_worker_main.o"],
   "environmentVariables": [{
@@ -3271,7 +3271,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.506s"
+  "walltime": "0.488s"
 }{
   "commandArgs": ["external/local_config_cc/libtool", "@bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/worker/libcompile_without_worker.a-2.params"],
   "environmentVariables": [{
@@ -3376,7 +3376,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.087s"
+  "walltime": "0.101s"
 }{
   "commandArgs": ["external/local_config_cc/libtool", "@bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/worker/libswift_runner.a-2.params"],
   "environmentVariables": [{
@@ -3488,7 +3488,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.045s"
+  "walltime": "0.047s"
 }{
   "commandArgs": ["external/local_config_cc/cc_wrapper.sh", "@bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/worker/worker-2.params"],
   "environmentVariables": [{
@@ -3635,7 +3635,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.104s"
+  "walltime": "0.113s"
 }{
   "commandArgs": ["external/local_config_cc/wrapped_clang_pp", "-D_FORTIFY_SOURCE\u003d1", "-fstack-protector", "-fcolor-diagnostics", "-Wall", "-Wthread-safety", "-Wself-assign", "-fno-omit-frame-pointer", "-g0", "-O2", "-DNDEBUG", "-DNS_BLOCK_ASSERTIONS\u003d1", "-std\u003dc++11", "DEBUG_PREFIX_MAP_PWD\u003d.", "-iquote", "external/build_bazel_rules_swift", "-iquote", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift", "-MD", "-MF", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/common/_objs/bazel_substitutions/bazel_substitutions.d", "-frandom-seed\u003dbazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/common/_objs/bazel_substitutions/bazel_substitutions.o", "-isysroot", "__BAZEL_XCODE_SDKROOT__", "-F__BAZEL_XCODE_SDKROOT__/System/Library/Frameworks", "-F__BAZEL_XCODE_DEVELOPER_DIR__/Platforms/MacOSX.platform/Developer/Library/Frameworks", "-mmacosx-version-min\u003d12.1", "-no-canonical-prefixes", "-pthread", "-g0", "-g0", "-no-canonical-prefixes", "-Wno-builtin-macro-redefined", "-D__DATE__\u003d\"redacted\"", "-D__TIMESTAMP__\u003d\"redacted\"", "-D__TIME__\u003d\"redacted\"", "-target", "x86_64-apple-macosx", "-c", "external/build_bazel_rules_swift/tools/common/bazel_substitutions.cc", "-o", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/common/_objs/bazel_substitutions/bazel_substitutions.o"],
   "environmentVariables": [{
@@ -3754,7 +3754,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.993s"
+  "walltime": "0.975s"
 }{
   "commandArgs": ["external/local_config_cc/wrapped_clang_pp", "-D_FORTIFY_SOURCE\u003d1", "-fstack-protector", "-fcolor-diagnostics", "-Wall", "-Wthread-safety", "-Wself-assign", "-fno-omit-frame-pointer", "-g0", "-O2", "-DNDEBUG", "-DNS_BLOCK_ASSERTIONS\u003d1", "-std\u003dc++11", "DEBUG_PREFIX_MAP_PWD\u003d.", "-iquote", "external/build_bazel_rules_swift", "-iquote", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift", "-MD", "-MF", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/common/_objs/file_system/file_system.d", "-frandom-seed\u003dbazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/common/_objs/file_system/file_system.o", "-isysroot", "__BAZEL_XCODE_SDKROOT__", "-F__BAZEL_XCODE_SDKROOT__/System/Library/Frameworks", "-F__BAZEL_XCODE_DEVELOPER_DIR__/Platforms/MacOSX.platform/Developer/Library/Frameworks", "-mmacosx-version-min\u003d12.1", "-no-canonical-prefixes", "-pthread", "-g0", "-g0", "-no-canonical-prefixes", "-Wno-builtin-macro-redefined", "-D__DATE__\u003d\"redacted\"", "-D__TIMESTAMP__\u003d\"redacted\"", "-D__TIME__\u003d\"redacted\"", "-target", "x86_64-apple-macosx", "-c", "external/build_bazel_rules_swift/tools/common/file_system.cc", "-o", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/common/_objs/file_system/file_system.o"],
   "environmentVariables": [{
@@ -3880,7 +3880,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.400s"
+  "walltime": "0.404s"
 }{
   "commandArgs": ["external/local_config_cc/wrapped_clang_pp", "-D_FORTIFY_SOURCE\u003d1", "-fstack-protector", "-fcolor-diagnostics", "-Wall", "-Wthread-safety", "-Wself-assign", "-fno-omit-frame-pointer", "-g0", "-O2", "-DNDEBUG", "-DNS_BLOCK_ASSERTIONS\u003d1", "-std\u003dc++11", "DEBUG_PREFIX_MAP_PWD\u003d.", "-iquote", "external/build_bazel_rules_swift", "-iquote", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift", "-MD", "-MF", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/common/_objs/path_utils/path_utils.d", "-frandom-seed\u003dbazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/common/_objs/path_utils/path_utils.o", "-isysroot", "__BAZEL_XCODE_SDKROOT__", "-F__BAZEL_XCODE_SDKROOT__/System/Library/Frameworks", "-F__BAZEL_XCODE_DEVELOPER_DIR__/Platforms/MacOSX.platform/Developer/Library/Frameworks", "-mmacosx-version-min\u003d12.1", "-no-canonical-prefixes", "-pthread", "-g0", "-g0", "-no-canonical-prefixes", "-Wno-builtin-macro-redefined", "-D__DATE__\u003d\"redacted\"", "-D__TIMESTAMP__\u003d\"redacted\"", "-D__TIME__\u003d\"redacted\"", "-target", "x86_64-apple-macosx", "-c", "external/build_bazel_rules_swift/tools/common/path_utils.cc", "-o", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/common/_objs/path_utils/path_utils.o"],
   "environmentVariables": [{
@@ -3999,7 +3999,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.394s"
+  "walltime": "0.362s"
 }{
   "commandArgs": ["external/local_config_cc/wrapped_clang_pp", "-D_FORTIFY_SOURCE\u003d1", "-fstack-protector", "-fcolor-diagnostics", "-Wall", "-Wthread-safety", "-Wself-assign", "-fno-omit-frame-pointer", "-g0", "-O2", "-DNDEBUG", "-DNS_BLOCK_ASSERTIONS\u003d1", "-std\u003dc++11", "DEBUG_PREFIX_MAP_PWD\u003d.", "-iquote", "external/build_bazel_rules_swift", "-iquote", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift", "-MD", "-MF", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/common/_objs/process/process.d", "-frandom-seed\u003dbazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/common/_objs/process/process.o", "-isysroot", "__BAZEL_XCODE_SDKROOT__", "-F__BAZEL_XCODE_SDKROOT__/System/Library/Frameworks", "-F__BAZEL_XCODE_DEVELOPER_DIR__/Platforms/MacOSX.platform/Developer/Library/Frameworks", "-mmacosx-version-min\u003d12.1", "-no-canonical-prefixes", "-pthread", "-g0", "-g0", "-no-canonical-prefixes", "-Wno-builtin-macro-redefined", "-D__DATE__\u003d\"redacted\"", "-D__TIMESTAMP__\u003d\"redacted\"", "-D__TIME__\u003d\"redacted\"", "-target", "x86_64-apple-macosx", "-c", "external/build_bazel_rules_swift/tools/common/process.cc", "-o", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/common/_objs/process/process.o"],
   "environmentVariables": [{
@@ -4125,7 +4125,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.587s"
+  "walltime": "0.441s"
 }{
   "commandArgs": ["external/local_config_cc/libtool", "@bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/common/libbazel_substitutions.a-2.params"],
   "environmentVariables": [{
@@ -4230,7 +4230,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.049s"
+  "walltime": "0.077s"
 }{
   "commandArgs": ["external/local_config_cc/libtool", "@bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/common/libfile_system.a-2.params"],
   "environmentVariables": [{
@@ -4335,7 +4335,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.123s"
+  "walltime": "0.084s"
 }{
   "commandArgs": ["external/local_config_cc/libtool", "@bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/common/libpath_utils.a-2.params"],
   "environmentVariables": [{
@@ -4440,7 +4440,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.087s"
+  "walltime": "0.121s"
 }{
   "commandArgs": ["external/local_config_cc/libtool", "@bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/common/libprocess.a-2.params"],
   "environmentVariables": [{
@@ -4545,7 +4545,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.088s"
+  "walltime": "0.080s"
 }{
   "commandArgs": ["external/local_config_cc/wrapped_clang_pp", "-D_FORTIFY_SOURCE\u003d1", "-fstack-protector", "-fcolor-diagnostics", "-Wall", "-Wthread-safety", "-Wself-assign", "-fno-omit-frame-pointer", "-g0", "-O2", "-DNDEBUG", "-DNS_BLOCK_ASSERTIONS\u003d1", "-std\u003dc++11", "DEBUG_PREFIX_MAP_PWD\u003d.", "-iquote", "external/build_bazel_rules_swift", "-iquote", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift", "-iquote", "external/com_github_nlohmann_json", "-iquote", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/com_github_nlohmann_json", "-isystem", "external/com_github_nlohmann_json/include", "-isystem", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/com_github_nlohmann_json/include", "-MD", "-MF", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/worker/_objs/compile_without_worker/compile_without_worker.d", "-frandom-seed\u003dbazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/worker/_objs/compile_without_worker/compile_without_worker.o", "-isysroot", "__BAZEL_XCODE_SDKROOT__", "-F__BAZEL_XCODE_SDKROOT__/System/Library/Frameworks", "-F__BAZEL_XCODE_DEVELOPER_DIR__/Platforms/MacOSX.platform/Developer/Library/Frameworks", "-mmacosx-version-min\u003d12.1", "-no-canonical-prefixes", "-pthread", "-g0", "-g0", "-no-canonical-prefixes", "-Wno-builtin-macro-redefined", "-D__DATE__\u003d\"redacted\"", "-D__TIMESTAMP__\u003d\"redacted\"", "-D__TIME__\u003d\"redacted\"", "-target", "x86_64-apple-macosx", "-c", "external/build_bazel_rules_swift/tools/worker/compile_without_worker.cc", "-o", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/worker/_objs/compile_without_worker/compile_without_worker.o"],
   "environmentVariables": [{
@@ -4937,7 +4937,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.537s"
+  "walltime": "0.482s"
 }{
   "commandArgs": ["external/local_config_cc/wrapped_clang_pp", "-D_FORTIFY_SOURCE\u003d1", "-fstack-protector", "-fcolor-diagnostics", "-Wall", "-Wthread-safety", "-Wself-assign", "-fno-omit-frame-pointer", "-g0", "-O2", "-DNDEBUG", "-DNS_BLOCK_ASSERTIONS\u003d1", "-std\u003dc++11", "DEBUG_PREFIX_MAP_PWD\u003d.", "-iquote", "external/build_bazel_rules_swift", "-iquote", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift", "-iquote", "external/com_github_nlohmann_json", "-iquote", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/com_github_nlohmann_json", "-isystem", "external/com_github_nlohmann_json/include", "-isystem", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/com_github_nlohmann_json/include", "-MD", "-MF", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/worker/_objs/swift_runner/output_file_map.d", "-frandom-seed\u003dbazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/worker/_objs/swift_runner/output_file_map.o", "-isysroot", "__BAZEL_XCODE_SDKROOT__", "-F__BAZEL_XCODE_SDKROOT__/System/Library/Frameworks", "-F__BAZEL_XCODE_DEVELOPER_DIR__/Platforms/MacOSX.platform/Developer/Library/Frameworks", "-mmacosx-version-min\u003d12.1", "-no-canonical-prefixes", "-pthread", "-g0", "-g0", "-no-canonical-prefixes", "-Wno-builtin-macro-redefined", "-D__DATE__\u003d\"redacted\"", "-D__TIMESTAMP__\u003d\"redacted\"", "-D__TIME__\u003d\"redacted\"", "-target", "x86_64-apple-macosx", "-c", "external/build_bazel_rules_swift/tools/worker/output_file_map.cc", "-o", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/worker/_objs/swift_runner/output_file_map.o"],
   "environmentVariables": [{
@@ -5322,7 +5322,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "2.187s"
+  "walltime": "2.235s"
 }{
   "commandArgs": ["external/local_config_cc/wrapped_clang_pp", "-D_FORTIFY_SOURCE\u003d1", "-fstack-protector", "-fcolor-diagnostics", "-Wall", "-Wthread-safety", "-Wself-assign", "-fno-omit-frame-pointer", "-g0", "-O2", "-DNDEBUG", "-DNS_BLOCK_ASSERTIONS\u003d1", "-std\u003dc++11", "DEBUG_PREFIX_MAP_PWD\u003d.", "-iquote", "external/build_bazel_rules_swift", "-iquote", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift", "-iquote", "external/com_github_nlohmann_json", "-iquote", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/com_github_nlohmann_json", "-isystem", "external/com_github_nlohmann_json/include", "-isystem", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/com_github_nlohmann_json/include", "-MD", "-MF", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/worker/_objs/swift_runner/swift_runner.d", "-frandom-seed\u003dbazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/worker/_objs/swift_runner/swift_runner.o", "-isysroot", "__BAZEL_XCODE_SDKROOT__", "-F__BAZEL_XCODE_SDKROOT__/System/Library/Frameworks", "-F__BAZEL_XCODE_DEVELOPER_DIR__/Platforms/MacOSX.platform/Developer/Library/Frameworks", "-mmacosx-version-min\u003d12.1", "-no-canonical-prefixes", "-pthread", "-g0", "-g0", "-no-canonical-prefixes", "-Wno-builtin-macro-redefined", "-D__DATE__\u003d\"redacted\"", "-D__TIMESTAMP__\u003d\"redacted\"", "-D__TIME__\u003d\"redacted\"", "-target", "x86_64-apple-macosx", "-c", "external/build_bazel_rules_swift/tools/worker/swift_runner.cc", "-o", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/worker/_objs/swift_runner/swift_runner.o"],
   "environmentVariables": [{
@@ -5707,7 +5707,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "1.747s"
+  "walltime": "1.730s"
 }{
   "commandArgs": ["external/local_config_cc/wrapped_clang_pp", "-D_FORTIFY_SOURCE\u003d1", "-fstack-protector", "-fcolor-diagnostics", "-Wall", "-Wthread-safety", "-Wself-assign", "-fno-omit-frame-pointer", "-g0", "-O2", "-DNDEBUG", "-DNS_BLOCK_ASSERTIONS\u003d1", "-std\u003dc++11", "DEBUG_PREFIX_MAP_PWD\u003d.", "-iquote", "external/build_bazel_rules_swift", "-iquote", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift", "-iquote", "external/com_github_nlohmann_json", "-iquote", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/com_github_nlohmann_json", "-iquote", "external/bazel_tools", "-iquote", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/bazel_tools", "-isystem", "external/com_github_nlohmann_json/include", "-isystem", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/com_github_nlohmann_json/include", "-MD", "-MF", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/worker/_objs/worker/no_worker_main.d", "-frandom-seed\u003dbazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/worker/_objs/worker/no_worker_main.o", "-isysroot", "__BAZEL_XCODE_SDKROOT__", "-F__BAZEL_XCODE_SDKROOT__/System/Library/Frameworks", "-F__BAZEL_XCODE_DEVELOPER_DIR__/Platforms/MacOSX.platform/Developer/Library/Frameworks", "-mmacosx-version-min\u003d12.1", "-no-canonical-prefixes", "-pthread", "-g0", "-g0", "-no-canonical-prefixes", "-Wno-builtin-macro-redefined", "-D__DATE__\u003d\"redacted\"", "-D__TIMESTAMP__\u003d\"redacted\"", "-D__TIME__\u003d\"redacted\"", "-target", "x86_64-apple-macosx", "-c", "external/build_bazel_rules_swift/tools/worker/no_worker_main.cc", "-o", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/worker/_objs/worker/no_worker_main.o"],
   "environmentVariables": [{
@@ -6099,7 +6099,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.457s"
+  "walltime": "0.435s"
 }{
   "commandArgs": ["external/local_config_cc/libtool", "@bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/worker/libcompile_without_worker.a-2.params"],
   "environmentVariables": [{
@@ -6204,7 +6204,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.074s"
+  "walltime": "0.128s"
 }{
   "commandArgs": ["external/local_config_cc/libtool", "@bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/worker/libswift_runner.a-2.params"],
   "environmentVariables": [{
@@ -6316,7 +6316,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.047s"
+  "walltime": "0.044s"
 }{
   "commandArgs": ["external/local_config_cc/cc_wrapper.sh", "@bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/worker/worker-2.params"],
   "environmentVariables": [{
@@ -6463,7 +6463,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.090s"
+  "walltime": "0.086s"
 }{
   "commandArgs": ["/usr/bin/lipo", "-create", "bazel-out/darwin_arm64-opt-exec-8F99CFCD-ST-dedf359489b7/bin/external/build_bazel_rules_swift/tools/worker/worker", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/worker/worker", "-output", "bazel-out/darwin_x86_64-opt-exec-8F99CFCD-ST-85c5ad3749cc/bin/external/build_bazel_rules_swift/tools/worker/universal_worker"],
   "environmentVariables": [{
@@ -6539,15 +6539,15 @@
   }, {
     "path": "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/Sources.output_file_map.json",
     "digest": {
-      "hash": "6d0920c25e258e783c2142bbacc770b1b3e0232551d4d540f906b81fdda77b7b",
-      "sizeBytes": "576",
+      "hash": "0217d6b142646ef46115870c72152ef5733b2dbec272b20063535fb5fed3e1fc",
+      "sizeBytes": "1127",
       "hashFunctionName": "SHA-256"
     }
   }, {
     "path": "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/examples_ios_HelloWorldSwift_Sources.swiftmodule-0.params",
     "digest": {
-      "hash": "275ec9ac6a5bfba72a94b3f57c3556ff8ed830a78ffe3272cf3401cd53bd97e8",
-      "sizeBytes": "1166",
+      "hash": "79d407b21674aacd108f99db10512248a74e2c2b82b941bdaae8b77826560f3b",
+      "sizeBytes": "1215",
       "hashFunctionName": "SHA-256"
     }
   }, {
@@ -6557,8 +6557,15 @@
       "sizeBytes": "1046",
       "hashFunctionName": "SHA-256"
     }
+  }, {
+    "path": "examples/ios/HelloWorldSwift/Sources/Dummy.swift",
+    "digest": {
+      "hash": "dda9b75f64b106eb544de201f599122d75abc483c5b156bba6c05c0f956dbc3c",
+      "sizeBytes": "18",
+      "hashFunctionName": "SHA-256"
+    }
   }],
-  "listedOutputs": ["bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/Sources_objs/Sources/AppDelegate.swift.o", "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/Sources_objs/Sources/AppDelegate.swift.partial_swiftmodule", "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/examples_ios_HelloWorldSwift_Sources.swiftdoc", "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/examples_ios_HelloWorldSwift_Sources.swiftmodule", "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/examples_ios_HelloWorldSwift_Sources.swiftsourceinfo"],
+  "listedOutputs": ["bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/Sources_objs/Sources/AppDelegate.swift.o", "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/Sources_objs/Sources/AppDelegate.swift.partial_swiftmodule", "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/Sources_objs/Sources/Dummy.swift.o", "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/Sources_objs/Sources/Dummy.swift.partial_swiftmodule", "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/examples_ios_HelloWorldSwift_Sources.swiftdoc", "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/examples_ios_HelloWorldSwift_Sources.swiftmodule", "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/examples_ios_HelloWorldSwift_Sources.swiftsourceinfo"],
   "remotable": true,
   "cacheable": true,
   "timeoutMillis": "0",
@@ -6567,15 +6574,29 @@
   "actualOutputs": [{
     "path": "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/Sources_objs/Sources/AppDelegate.swift.o",
     "digest": {
-      "hash": "96ae1d834d0b3711d4b1ccd89eb8542803cfaaea0f2ac04bb68883e4b5b5528b",
-      "sizeBytes": "50592",
+      "hash": "5201c67dc86f14d1fba4ad7c0286dfffe3826a0163cff2abb4537cddf5c2f970",
+      "sizeBytes": "51016",
       "hashFunctionName": "SHA-256"
     }
   }, {
     "path": "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/Sources_objs/Sources/AppDelegate.swift.partial_swiftmodule",
     "digest": {
-      "hash": "2442a3ce9262c872df502badbce93565289b01147a178b777869d9b1d7170b19",
-      "sizeBytes": "39668",
+      "hash": "914a99cb234cb5991cd6f05b3472066663d08f58c2bb8dd26e249f040848b575",
+      "sizeBytes": "39684",
+      "hashFunctionName": "SHA-256"
+    }
+  }, {
+    "path": "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/Sources_objs/Sources/Dummy.swift.o",
+    "digest": {
+      "hash": "b26634a17fd6ea730940d9f36e41820112eb6c9fc285279c9266cacfd992640e",
+      "sizeBytes": "7632",
+      "hashFunctionName": "SHA-256"
+    }
+  }, {
+    "path": "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/Sources_objs/Sources/Dummy.swift.partial_swiftmodule",
+    "digest": {
+      "hash": "c3d3e4967bd1bcacf3acee258dc7538c41388c60c924bda8c205b527efc1406d",
+      "sizeBytes": "14456",
       "hashFunctionName": "SHA-256"
     }
   }, {
@@ -6588,15 +6609,15 @@
   }, {
     "path": "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/examples_ios_HelloWorldSwift_Sources.swiftmodule",
     "digest": {
-      "hash": "d736be6030d144573b1df003d81d1794fc435ca5fa67289e151232cbe960dd08",
-      "sizeBytes": "39124",
+      "hash": "7a58498f6a45ac722d64b5cbb5adfdc74495e044ab1e34ab3727b8595a86e5f1",
+      "sizeBytes": "39140",
       "hashFunctionName": "SHA-256"
     }
   }, {
     "path": "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/examples_ios_HelloWorldSwift_Sources.swiftsourceinfo",
     "digest": {
-      "hash": "d175b03f2ac24486a3a13f1797a1f1e73243a0e15158b9678bf4927a0116a59a",
-      "sizeBytes": "1336",
+      "hash": "9cc3d2d8c5dbb4885ab0d764cb3beba7e1dc63da7f0c3ff7b0fe9d1884ab28b6",
+      "sizeBytes": "1564",
       "hashFunctionName": "SHA-256"
     }
   }],
@@ -6605,7 +6626,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "2.364s"
+  "walltime": "2.706s"
 }{
   "commandArgs": ["external/local_config_cc/libtool", "@bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/libSources.a-2.params"],
   "environmentVariables": [{
@@ -6630,15 +6651,22 @@
   "inputs": [{
     "path": "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/Sources_objs/Sources/AppDelegate.swift.o",
     "digest": {
-      "hash": "96ae1d834d0b3711d4b1ccd89eb8542803cfaaea0f2ac04bb68883e4b5b5528b",
-      "sizeBytes": "50592",
+      "hash": "5201c67dc86f14d1fba4ad7c0286dfffe3826a0163cff2abb4537cddf5c2f970",
+      "sizeBytes": "51016",
+      "hashFunctionName": "SHA-256"
+    }
+  }, {
+    "path": "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/Sources_objs/Sources/Dummy.swift.o",
+    "digest": {
+      "hash": "b26634a17fd6ea730940d9f36e41820112eb6c9fc285279c9266cacfd992640e",
+      "sizeBytes": "7632",
       "hashFunctionName": "SHA-256"
     }
   }, {
     "path": "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/libSources.a-2.params",
     "digest": {
-      "hash": "7a10c83e12f852b28ecb37a41104b644303f489eef822c4969c8f3a188919edf",
-      "sizeBytes": "317",
+      "hash": "7e5226efcdd8fe0bc055870e4785b3705f692c6a3f4dcae7329384a7d3e41dea",
+      "sizeBytes": "463",
       "hashFunctionName": "SHA-256"
     }
   }, {
@@ -6700,8 +6728,8 @@
   "actualOutputs": [{
     "path": "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/libSources.a",
     "digest": {
-      "hash": "d7ebfd90696909b5d5359c836d9dcb0fde0bee3d9473d3cbf6653dc09ebf3ffe",
-      "sizeBytes": "57848",
+      "hash": "d9553c929c3b1160e4c33e9273a8d069d5bb7d8ce20884d22e0280c06cc6c3ce",
+      "sizeBytes": "67408",
       "hashFunctionName": "SHA-256"
     }
   }],
@@ -6710,7 +6738,7 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.051s"
+  "walltime": "0.047s"
 }{
   "commandArgs": ["external/local_config_cc/wrapped_clang", "@bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/HelloWorldSwift_bin-2.params"],
   "environmentVariables": [{
@@ -6756,15 +6784,15 @@
   }, {
     "path": "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/examples_ios_HelloWorldSwift_Sources.swiftmodule",
     "digest": {
-      "hash": "d736be6030d144573b1df003d81d1794fc435ca5fa67289e151232cbe960dd08",
-      "sizeBytes": "39124",
+      "hash": "7a58498f6a45ac722d64b5cbb5adfdc74495e044ab1e34ab3727b8595a86e5f1",
+      "sizeBytes": "39140",
       "hashFunctionName": "SHA-256"
     }
   }, {
     "path": "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/libSources.a",
     "digest": {
-      "hash": "d7ebfd90696909b5d5359c836d9dcb0fde0bee3d9473d3cbf6653dc09ebf3ffe",
-      "sizeBytes": "57848",
+      "hash": "d9553c929c3b1160e4c33e9273a8d069d5bb7d8ce20884d22e0280c06cc6c3ce",
+      "sizeBytes": "67408",
       "hashFunctionName": "SHA-256"
     }
   }, {
@@ -6826,8 +6854,8 @@
   "actualOutputs": [{
     "path": "bazel-out/ios-x86_64-min8.0-applebin_ios-ios_x86_64-fastbuild-ST-bc46a42dbfe8/bin/examples/ios/HelloWorldSwift/HelloWorldSwift_bin",
     "digest": {
-      "hash": "755b243842b5f2afb7ab5c57bd9b7b81a55f0680e3b7cfa4794617621df1f072",
-      "sizeBytes": "97920",
+      "hash": "bc7ce4a5435112d976e5b91d7d8527a3d55d67bfced794f409e80c79c85925e5",
+      "sizeBytes": "97928",
       "hashFunctionName": "SHA-256"
     }
   }],
@@ -6836,5 +6864,5 @@
   "status": "",
   "exitCode": 0,
   "remoteCacheable": true,
-  "walltime": "0.130s"
+  "walltime": "0.128s"
 }
